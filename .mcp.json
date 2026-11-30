@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mcp-audit": {
+      "type": "http",
+      "url": "https://web3project.top/mcp"
+    }
+  }
+}

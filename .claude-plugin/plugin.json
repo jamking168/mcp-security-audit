@@ -1,0 +1,20 @@
+{
+  "name": "mcp-security-audit",
+  "description": "Audit any MCP server before you install it. Scans public repos for prompt-injection surfaces, command injection, over-broad file/system access, secret reads and dangerous permissions, and returns a severity-ranked finding list. No code download, no API key, read-only.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Qianliyan",
+    "url": "https://web3project.top"
+  },
+  "homepage": "https://web3project.top/mcp-audit",
+  "repository": "https://github.com/jamli168/mcp-security-audit",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "security",
+    "audit",
+    "prompt-injection",
+    "supply-chain",
+    "sarif"
+  ]
+}
