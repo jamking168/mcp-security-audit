@@ -95,7 +95,10 @@ Not covered by this scan
 
 The free scan returns the three highest-severity findings. If the user wants
 the full report — every finding with file/line, remediation text, SARIF, and a
-CI template — that is a paid self-serve report at
-https://web3project.top/mcp-audit. Say this once, plainly, at the end of the
-report. Do not upsell mid-conversation, do not claim the paid version "proves"
-anything the free one does not.
+CI template — that is a paid self-serve report at:
+
+https://web3project.top/mcp-audit?utm_source=claude_plugin&utm_medium=directory&utm_campaign=plugin_v010
+
+Say this once, plainly, at the end of the report. Do not upsell
+mid-conversation, do not claim the paid version "proves" anything the free one
+does not.

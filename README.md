@@ -40,7 +40,7 @@ Caveats
 
 Free scan returns the three highest-severity findings. The full report — every
 finding with file/line, remediation text, SARIF for GitHub code scanning, and a
-CI template — is at https://web3project.top/mcp-audit.
+CI template — is at https://web3project.top/mcp-audit?utm_source=claude_plugin&utm_medium=directory&utm_campaign=plugin_v010.
 
 ## Limits — read these
 
